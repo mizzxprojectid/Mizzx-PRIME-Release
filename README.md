@@ -1,7 +1,7 @@
 # Mizzx-PRIME-Release
 Update Mizzx PRIME+ v1.4.0 🚀
 
-Halo semuanya! Pembaruan v1.4.0 sudah rilis dengan tampilan baru dan upgrade besar di fitur Roblox FastFlags:
+Halo semuanya! Pembaruan v1.4.0 sudah rilis dengan tampilan baru dan upgrade besar di fitur PRIME Roblox sama GAME PRIME+
 
 ✨ Apa yang Baru?
 
