@@ -1,32 +1,26 @@
 # Mizzx-PRIME-Release
-Update Mizzx PRIME+ v1.3.2 🚀
+Update Mizzx PRIME+ v1.4.0 🚀
 
-Halo semuanya! Pembaruan v1.3.2 sudah rilis dengan tampilan baru dan upgrade besar di fitur Roblox FastFlags:
+Halo semuanya! Pembaruan v1.4.0 sudah rilis dengan tampilan baru dan upgrade besar di fitur Roblox FastFlags:
 
 ✨ Apa yang Baru?
 
-UI & Navigasi Baru: Side Navigation Drawer menggantikan bottom bar lama, beranda 1 layar penuh tanpa scroll + tombol Refresh Turbo Telemetry.
+PRIME Roblox (Baru di Beranda): FastFlags dengan 2 pack baru (potato_lite_free 60 FPS / potato_240_pro 240 FPS), 7 preset game dengan ikon map live otomatis, pencarian game in-app, dan toggle FPS Limit Android.
 
-Quick Settings Tile: Kontrol Core Engine langsung dari panel notifikasi Android.
+Sensi Stabilitas (Overlay): Pengaturan sensitivitas langsung dari Console Deck lengkap dengan profil per-game (GLOBAL/paket game), biner native touchremap_arm64_v3, dan fitur berbagi kode sensitivitas.
 
-Root LV 3 (Opsional): Live Kernel Monitor, Drop RAM & CPU Governor untuk perangkat Root.
+Console Deck & Overlay: Tata letak responsif portrait & landscape serta auto-hide Tampilkan ketukan saat bermain.
 
-Halaman Lengkap Baru: Support Center, About & Legal, Update History, dan Settings Editor.
+Opening Sinematik + Audio: Animasi logo MP di layar hitam AMOLED dengan efek audio sci-fi bass drop (durasi tetap normal meski skala animasi HP 0x).
 
-Roblox FastFlags Upgrade:
+Pre-Flight Check & Process Manager (Free): Cek RAM bebas, storage, baterai, dan suhu sebelum main, plus pantau PID & Stop Semua aman.
 
-Perapihan UI menyeluruh di semua tab (Home, Tweak, Flag, Packs, Game, Session) + floating pill bar 58dp dengan ikon outlined/filled.
+5 Fitur Performa & 5 Fitur FPS/Layar (Free): Game Mode, Downscale, ART/Dexopt, Standby Bucket, Batas Cache RAM, Resolusi/DPI cepat, Immersive Mode, Anti-Blur, Kunci Kecerahan, dan Stay Awake.
 
-Ikon asli aplikasi Roblox di kartu header.
+Mode Ringan Auto-Reset & Proteksi Tekstur: Otomatis kembali ke 100% saat keluar game, serta penandaan TIDAK SUPPORT untuk GPU non-Adreno.
 
-Fitur Launch & Performance lengkap: Native compile (otomatis), Boost mode, Buka game pilihan saat Apply, Disable vsync, dan pilihan kualitas grafis Boost graphics quality (Off / Light / Medium / Max speed).
+Perekam Layar v2: Finalisasi di background anti-ANR, dukungan audio Mikrofon (Android 10+), dan indikator status penyimpanan rekaman.
 
-15 tweak Experimental (EXP) & Disable vsync kini khusus pengguna Standard / PRO.
-
-Perbaikan pack Volleyball Legends (252 flag).
-
-Lainnya: Profil Hemat Baterai (Free) pindah ke tab Suhu & Sistem, perbaikan scroll dialog lanskap, dan optimasi PrimeConsoleWidgets.
-
-Silakan update ke v1.3.2 dan rasakan bedanya! Kalau ada bug atau saran fitur, langsung drop di komentar/grup ya. 🙌
+Silakan update ke v1.4.0 dan rasakan bedanya! Kalau ada bug atau saran fitur, langsung drop di komentar/grup ya. 🙌
 
 (Catatan: Tidak berafiliasi dengan Roblox. Mengubah pengaturan client mungkin melanggar Ketentuan Layanan Roblox — gunakan dengan bijak.)
